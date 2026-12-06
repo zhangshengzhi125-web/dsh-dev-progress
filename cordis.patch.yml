@@ -1,0 +1,4 @@
+- insert:
+    - id: local-dev-progress
+      name: '@local/dev-progress'
+      config: {}

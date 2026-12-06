@@ -1,0 +1,63 @@
+{
+  "name": "dsh-dev-progress",
+  "version": "1.0.0",
+  "description": "Project requirements, assignments and progress reports in the DSH sidebar",
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "board.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "example.md",
+    "README.md",
+    "board.test.js"
+  ],
+  "scripts": {
+    "test": "node board.test.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-api-remotes"
+      ]
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhangshengzhi125-web/dsh-dev-progress.git"
+  },
+  "homepage": "https://github.com/zhangshengzhi125-web/dsh-dev-progress#readme",
+  "bugs": {
+    "url": "https://github.com/zhangshengzhi125-web/dsh-dev-progress/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "progress",
+    "task-board",
+    "project"
+  ],
+  "author": {
+    "name": "zhangshengzhi125-web"
+  }
+}
