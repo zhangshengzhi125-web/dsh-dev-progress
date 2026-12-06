@@ -12,9 +12,10 @@
 git clone https://github.com/zhangshengzhi125-web/dsh-dev-progress.git
 ```
 
-方式二（npm，发布后）：
+方式二（npm，**尚未发布**）：
 
 ```bash
+# 发布前不可用；如后续发布到 npm，命令为：
 dsh plugin --profile desktop add dsh-dev-progress
 ```
 
